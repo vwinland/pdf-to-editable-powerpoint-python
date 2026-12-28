@@ -18,10 +18,8 @@ modules/
 *.so
 *.dll
 *.pptx
-!output/
-output/*
-!output/image_based.pptx
-!output/structured_output_revalidated.pptx
+!examples/image_based.pptx
+!examples/structured_output_revalidated.pptx
 ~$*.pptx
 
 .DS_Store

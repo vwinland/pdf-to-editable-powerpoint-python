@@ -7,11 +7,13 @@ from pptx import Presentation
 from pptx.enum.shapes import MSO_SHAPE_TYPE
 
 from apryse_pdf_to_pptx import convert_pdf_to_editable_pptx
-from image_to_pptx import convert_pdf_to_image_pptx
+from pdf_to_image_pptx import convert_pdf_to_image_pptx
 
 
 SAMPLE_PDF = (
-    Path(__file__).resolve().parents[1] / "samples" / "accessibility_export.pdf"
+    Path(__file__).resolve().parents[1]
+    / "samples"
+    / "floppy_disk_solutions_accessibility.pdf"
 )
 
 
@@ -89,7 +91,7 @@ def test_rejects_mixed_page_aspect_ratios(
         def close(self) -> None:
             pass
 
-    monkeypatch.setattr("image_to_pptx.pdfium.PdfDocument", FakeDocument)
+    monkeypatch.setattr("pdf_to_image_pptx.pdfium.PdfDocument", FakeDocument)
 
     with pytest.raises(ValueError, match="different aspect ratio"):
         convert_pdf_to_image_pptx(SAMPLE_PDF, tmp_path / "result.pptx")
