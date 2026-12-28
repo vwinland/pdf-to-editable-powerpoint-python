@@ -13,7 +13,7 @@ from pdf_to_image_pptx import convert_pdf_to_image_pptx
 SAMPLE_PDF = (
     Path(__file__).resolve().parents[1]
     / "samples"
-    / "floppy_disk_solutions_accessibility.pdf"
+    / "floppy_disk_solutions.pdf"
 )
 
 

@@ -4,21 +4,23 @@ This repository accompanies the DEV.to article of the same name. The article
 is an experiment comparing what two PDF export settings preserve when a
 fictional six-slide presentation is reconstructed as PowerPoint. The repository
 contains the PDF exports, conversion code, and representative outputs; it is
-not intended as a step-by-step tutorial. No original PowerPoint deck is
-included.
+not intended as a step-by-step tutorial. The original PowerPoint deck is kept
+private and is not included.
 
 ## Research materials
 
-- Accessibility-oriented PDF export:
-  [`samples/floppy_disk_solutions_accessibility.pdf`](samples/floppy_disk_solutions_accessibility.pdf)
+- Primary accessibility-tagged PDF:
+  [`samples/floppy_disk_solutions.pdf`](samples/floppy_disk_solutions.pdf)
 - Print-oriented PDF export:
   [`samples/floppy_disk_solutions_print.pdf`](samples/floppy_disk_solutions_print.pdf)
 - Published conversion examples:
   [`examples/image_based.pptx`](examples/image_based.pptx) and
   [`examples/structured_output_revalidated.pptx`](examples/structured_output_revalidated.pptx)
 
-The published examples are based on the accessibility-oriented PDF. Trial
-Structured Output may display an Apryse watermark.
+The primary PDF contains accessibility tags. The print-to-PDF version is
+untagged and supports the comparison of export methods. Published examples are
+based on the primary PDF. Trial Structured Output may display an Apryse
+watermark.
 
 Both published PDF samples have empty standard metadata fields.
 
@@ -83,7 +85,7 @@ Run the image-based conversion for either export:
 
 ```bash
 .venv/bin/python pdf_to_image_pptx.py \
-  samples/floppy_disk_solutions_accessibility.pdf \
+  samples/floppy_disk_solutions.pdf \
   output/image_based.pptx
 .venv/bin/python pdf_to_image_pptx.py \
   samples/floppy_disk_solutions_print.pdf \
@@ -94,7 +96,7 @@ Run Structured Output with the extracted module's `Lib` directory:
 
 ```bash
 .venv/bin/python apryse_pdf_to_pptx.py \
-  samples/floppy_disk_solutions_accessibility.pdf \
+  samples/floppy_disk_solutions.pdf \
   output/structured_output.pptx \
   --module-lib "$HOME/Downloads/Lib"
 ```
