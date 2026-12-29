@@ -14,8 +14,8 @@ private and is not included.
 - Print-oriented PDF export:
   [`samples/floppy_disk_solutions_print.pdf`](samples/floppy_disk_solutions_print.pdf)
 - Published conversion examples:
-  [`examples/image_based.pptx`](examples/image_based.pptx) and
-  [`examples/structured_output_revalidated.pptx`](examples/structured_output_revalidated.pptx)
+  [`examples/floppy_disk_solutions_image_based.pptx`](examples/floppy_disk_solutions_image_based.pptx) and
+  [`examples/floppy_disk_solutions_reconstructed.pptx`](examples/floppy_disk_solutions_reconstructed.pptx)
 
 The primary PDF contains accessibility tags. The print-to-PDF version is
 untagged and supports the comparison of export methods. Published examples are

@@ -18,8 +18,8 @@ modules/
 *.so
 *.dll
 *.pptx
-!examples/image_based.pptx
-!examples/structured_output_revalidated.pptx
+!examples/floppy_disk_solutions_image_based.pptx
+!examples/floppy_disk_solutions_reconstructed.pptx
 ~$*.pptx
 
 .DS_Store
