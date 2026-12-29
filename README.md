@@ -3,9 +3,7 @@
 This repository accompanies the DEV.to article of the same name. The article
 is an experiment comparing what two PDF export settings preserve when a
 fictional six-slide presentation is reconstructed as PowerPoint. The repository
-contains the PDF exports, conversion code, and representative outputs; it is
-not intended as a step-by-step tutorial. The original PowerPoint deck is kept
-private and is not included.
+contains the PDF exports, conversion code, and representative outputs. The original PowerPoint deck is not included.
 
 ## Research materials
 
@@ -133,3 +131,9 @@ dependency set meets any organization's policy.
 - [PDF-to-Office conversion API](https://docs.apryse.com/core/conversion/convert-to-office.md)
 - [Structured Output module](https://docs.apryse.com/core/learn-more/modules.md#structured-output-module)
 - [Apryse evaluation and trial period](https://docs.apryse.com/core/learn-more/demo.md)
+
+## Author
+
+Created by Vanna Winland, Developer Writer at Apryse,
+as a companion project to the DEV.to article
+"PDF to PowerPoint in Python: A Little Digital Archaeology."
